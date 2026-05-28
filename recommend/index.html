@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <!-- Google Tag Manager -->
+    <script>
+      (function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+        var f = d.getElementsByTagName(s)[0],
+          j = d.createElement(s),
+          dl = l != "dataLayer" ? "&l=" + l : "";
+        j.async = true;
+        j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+        f.parentNode.insertBefore(j, f);
+      })(window, document, "script", "dataLayer", "GTM-KTQ6WVQ7");
+    </script>
+    <!-- End Google Tag Manager -->
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>써브웨이 AI 내 입맛 추천</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+      <iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-KTQ6WVQ7"
+        height="0"
+        width="0"
+        style="display: none; visibility: hidden"
+      ></iframe>
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <main class="app-container">
+      <div class="phone-frame">
+        <!-- 상단 고정 이미지 -->
+        <header class="fixed-top-bar">
+          <img src="images/top.png" alt="써브웨이 상단 바" />
+        </header>
+
+        <!-- 실제 추천 기능 콘텐츠 -->
+        <div class="app-content">
+          <!-- 질문 화면: 접속하면 바로 시작 -->
+          <section id="quiz-screen" class="screen active">
+            <div class="quiz-top">
+              <p class="page-title">AI 내 입맛 추천</p>
+
+              <div class="progress-area">
+                <p id="progress-text">1 / 5</p>
+
+                <div class="progress-bar">
+                  <div id="progress-fill"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="question-card">
+              <p class="small-label">취향 선택</p>
+
+              <h2 id="question-title"></h2>
+
+              <div id="option-container" class="option-container"></div>
+            </div>
+          </section>
+
+          <!-- 결과 화면 -->
+          <section id="result-screen" class="screen">
+            <p class="page-title">추천 결과</p>
+
+            <div class="result-card">
+              <p class="small-label">써브웨이 추천</p>
+
+              <h2 id="type-name"></h2>
+
+              <div class="menu-visual">
+                <img id="menu-image" src="" alt="추천 샌드위치 이미지" />
+              </div>
+
+              <p class="region" id="menu-region"></p>
+
+              <h1 id="menu-name"></h1>
+
+              <p id="menu-reason"></p>
+            </div>
+
+            <div class="keyword-area">
+              <p>취향 키워드</p>
+              <div id="keyword-list" class="keyword-list"></div>
+            </div>
+
+            <div class="second-card">
+              <p>비슷한 추천 메뉴</p>
+              <strong id="second-menu-name"></strong>
+            </div>
+
+            <button id="order-button" class="primary-button order-button">
+              주문하기
+            </button>
+
+            <button id="retry-button" class="primary-button retry-button">
+              다시 추천받기
+            </button>
+
+            <!-- 주문 완료 팝업 -->
+            <div id="order-modal" class="modal-overlay">
+              <div class="modal-card">
+                <div class="modal-icon">✓</div>
+                <h2>주문이 완료되었습니다</h2>
+                <p>감사합니다!<br />잠시 후 매장에서 준비를 시작합니다.</p>
+                <button id="modal-close-button" class="modal-button">
+                  확인
+                </button>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- 하단 고정 이미지 -->
+        <nav class="fixed-bottom-nav">
+          <img src="images/footer.png" alt="써브웨이 하단 네비게이션" />
+        </nav>
+      </div>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
